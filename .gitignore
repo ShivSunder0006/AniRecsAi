@@ -1,0 +1,27 @@
+# Ignore Python cache / build stuff
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Project-specific
+anime_data.csv   # cached dataset
+.env             # secrets (MAL keys, etc.)
